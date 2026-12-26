@@ -73,5 +73,4 @@ Compare the number, press `Same` in both windows and type.
 - [x] Safety number (stop MITM)
 - [x] Double Ratchet
 - [x] Panic button
-- [ ] Relay as a Tor onion service
 - [x] GUI
